@@ -1,0 +1,51 @@
+34 R 1200000|I'm 34 years old, resident, salary 12 LPA, no deductions.
+26 R 960000|Bhai, meri salary 80k monthly hai, 26 saal, resident, koi deduction nahi
+45 N 1500000|NRI; age 45; gross salary Rs 15 lakh yearly; nothing to claim
+62 R 1000000 c=150000|Resident Indian, aged 62, I earn 10 lakh per year and PPF 1.5 lakh yearly, nothing else.
+29 R 1800000 nps=50000|I am 29, resident, annual salary 18L, additional NPS 50k pa, no other claims
+30 R 840000|main 30 saal hu, resident, monthly pay 70000, bas itna
+80 R 550000|Age 80; resident; pay 550000 annual; no claims
+28 R 1275000|resident, age 28, salary 12.75 lpa, nothing else
+27 R 775000|Resident; 27 yrs; annual income ₹7,75,000; no deductions
+58 R 6000000|58, resident, salary 0.6 crore yearly, nothing else
+36 R 1200000 parents=48000 parent_senior=1|36, resident, salary 12 LPA, parents premium 4k monthly, senior parents, no other claims
+31 R 1500000 health=28000 family_senior=0|31, resident, salary 15 LPA, family premium 28k yearly, family under 60, that is all
+39 R 1600000 interest=225000 limited=0|39, resident, salary 16 LPA, home loan interest 225000 yearly, qualifying loan, no other deductions
+46 R 2300000 interest=80000 limited=1|46, resident, salary 23 LPA, annual interest 80k, repair loan, nothing else
+40 R 1200000 basic=600000 hra=240000 rent=216000 metro=1|40, resident, annual salary 12L, monthly basic 50k, monthly HRA 20k, kiraya 18k monthly, Delhi, bas itna
+25 R 900000 basic=400000 hra=100000 rent=120000 metro=0|25, resident, salary 9lpa, annual basic 4L, HRA 1L yearly, monthly rent 10k, Pune, nothing else
+33 R 2000000 c=160000 nps=45000|age 33, resident, yearly salary 20 lac, 80C 160k pa, 80CCD(1B) 45k yearly, nothing else
+48 N 3000000|non-resident, age 48, yearly salary 30 lakh, no claims
+60 R 720000 health=50000 family_senior=1|age is 60, Indian resident, salary 60k/month, annual self premium 50k, senior family, no other claims
+35 R 1080000 c=60000|35 saal, resident, mera vetan 90k monthly hai, PPF 5k monthly, bas itna
+22 R 300000|Age 22, resident, I earn 25000 per month, no claims
+50 R 10000000|resident, annual salary 1 cr, 50 years old, no claims
+41 R 1550000 parents=23000 parent_senior=0|41, resident, pay 15.5L yearly, annual parent premium 23k, parents under 60, nothing else
+32 R 1440000|32, resident, monthly salary 1.2 lakh, no claims
+38 R 1400000 c=70000|38, resident, salary 14LPA, annual ELSS 70k, nothing else
+?|I earn well. How much will I pay?
+?|Bhai meri salary 12 lakh hai
+?|30, resident, salary 75k, no claims
+?|resident, 32, salary 10 LPA, salary 11 LPA, no claims
+?|age 30, 31 years old, salary 15 LPA, resident, no claims
+?|resident, NRI, 24, salary 6 LPA, no claims
+?|35, 14 lakh CTC, resident, no deductions
+?|30, salary 9 LPA, no claims
+?|resident, salary 10 LPA, nothing else
+?|32, resident, nothing else
+?|34, resident, salary 18 LPA
+?|26, resident, salary 9 LPA, annual HRA 2L, nothing else
+?|29, resident, salary 10 LPA, annual rent 2L, annual HRA 1L, annual basic 4L, nothing else
+?|32, resident, salary 15 LPA, annual parents premium 45k, nothing else
+?|resident, 40, salary 18 LPA, annual interest 2L, nothing else
+?|29, resident, salary 12 LPA, annual 80C 1L, no deductions
+?|30, resident, monthly salary 12 LPA, no claims
+?|Main 26 saal ka hu aur 80C shayad 50k hai
+?|40, resident, salary 12 LPA, 80C 50k yearly, ELSS 20k yearly, nothing else
+?|32, resident, salary 15 LPA, PPF -20000 yearly, nothing else
+?|30, resident, salary 10 LPA, business profit 1L, nothing else
+?|Delhi ya Pune shift ho raha hu, rent badlega
+?|27, resident, salary 12 LPA, NPS 50k yearly, nothing else
+?|25, resident, salary 10 LPA, health premium 30k yearly, nothing else
+?|30, resident, salary 10 LPA, annual basic 9L, annual HRA 4L, annual rent 5L, metro, nothing else
+?|31, resident, salary around 15 LPA, no claims

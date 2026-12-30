@@ -1,0 +1,429 @@
+{"id": "T0001", "group": "calculator", "profile": {"salary": 100000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0002", "group": "calculator", "profile": {"salary": 200000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0003", "group": "calculator", "profile": {"salary": 300000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0004", "group": "calculator", "profile": {"salary": 400000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0005", "group": "calculator", "profile": {"salary": 500000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0006", "group": "calculator", "profile": {"salary": 600000, "age": 34, "resident": true}, "expected": {"2024-25": [23400, 0], "2025-26": [23400, 0]}}
+{"id": "T0007", "group": "calculator", "profile": {"salary": 700000, "age": 34, "resident": true}, "expected": {"2024-25": [44200, 0], "2025-26": [44200, 0]}}
+{"id": "T0008", "group": "calculator", "profile": {"salary": 800000, "age": 34, "resident": true}, "expected": {"2024-25": [65000, 23400], "2025-26": [65000, 0]}}
+{"id": "T0009", "group": "calculator", "profile": {"salary": 900000, "age": 34, "resident": true}, "expected": {"2024-25": [85800, 33800], "2025-26": [85800, 0]}}
+{"id": "T0010", "group": "calculator", "profile": {"salary": 1000000, "age": 34, "resident": true}, "expected": {"2024-25": [106600, 44200], "2025-26": [106600, 0]}}
+{"id": "T0011", "group": "calculator", "profile": {"salary": 1100000, "age": 34, "resident": true}, "expected": {"2024-25": [132600, 55900], "2025-26": [132600, 0]}}
+{"id": "T0012", "group": "calculator", "profile": {"salary": 1200000, "age": 34, "resident": true}, "expected": {"2024-25": [163800, 71500], "2025-26": [163800, 0]}}
+{"id": "T0013", "group": "calculator", "profile": {"salary": 1300000, "age": 34, "resident": true}, "expected": {"2024-25": [195000, 88400], "2025-26": [195000, 26000]}}
+{"id": "T0014", "group": "calculator", "profile": {"salary": 1400000, "age": 34, "resident": true}, "expected": {"2024-25": [226200, 109200], "2025-26": [226200, 81900]}}
+{"id": "T0015", "group": "calculator", "profile": {"salary": 1500000, "age": 34, "resident": true}, "expected": {"2024-25": [257400, 130000], "2025-26": [257400, 97500]}}
+{"id": "T0016", "group": "calculator", "profile": {"salary": 1600000, "age": 34, "resident": true}, "expected": {"2024-25": [288600, 153400], "2025-26": [288600, 113100]}}
+{"id": "T0017", "group": "calculator", "profile": {"salary": 1700000, "age": 34, "resident": true}, "expected": {"2024-25": [319800, 184600], "2025-26": [319800, 130000]}}
+{"id": "T0018", "group": "calculator", "profile": {"salary": 1800000, "age": 34, "resident": true}, "expected": {"2024-25": [351000, 215800], "2025-26": [351000, 150800]}}
+{"id": "T0019", "group": "calculator", "profile": {"salary": 1900000, "age": 34, "resident": true}, "expected": {"2024-25": [382200, 247000], "2025-26": [382200, 171600]}}
+{"id": "T0020", "group": "calculator", "profile": {"salary": 2000000, "age": 34, "resident": true}, "expected": {"2024-25": [413400, 278200], "2025-26": [413400, 192400]}}
+{"id": "T0021", "group": "calculator", "profile": {"salary": 2100000, "age": 34, "resident": true}, "expected": {"2024-25": [444600, 309400], "2025-26": [444600, 214500]}}
+{"id": "T0022", "group": "calculator", "profile": {"salary": 2200000, "age": 34, "resident": true}, "expected": {"2024-25": [475800, 340600], "2025-26": [475800, 240500]}}
+{"id": "T0023", "group": "calculator", "profile": {"salary": 2300000, "age": 34, "resident": true}, "expected": {"2024-25": [507000, 371800], "2025-26": [507000, 266500]}}
+{"id": "T0024", "group": "calculator", "profile": {"salary": 2400000, "age": 34, "resident": true}, "expected": {"2024-25": [538200, 403000], "2025-26": [538200, 292500]}}
+{"id": "T0025", "group": "calculator", "profile": {"salary": 2500000, "age": 34, "resident": true}, "expected": {"2024-25": [569400, 434200], "2025-26": [569400, 319800]}}
+{"id": "T0026", "group": "calculator", "profile": {"salary": 2600000, "age": 34, "resident": true}, "expected": {"2024-25": [600600, 465400], "2025-26": [600600, 351000]}}
+{"id": "T0027", "group": "calculator", "profile": {"salary": 2700000, "age": 34, "resident": true}, "expected": {"2024-25": [631800, 496600], "2025-26": [631800, 382200]}}
+{"id": "T0028", "group": "calculator", "profile": {"salary": 2800000, "age": 34, "resident": true}, "expected": {"2024-25": [663000, 527800], "2025-26": [663000, 413400]}}
+{"id": "T0029", "group": "calculator", "profile": {"salary": 2900000, "age": 34, "resident": true}, "expected": {"2024-25": [694200, 559000], "2025-26": [694200, 444600]}}
+{"id": "T0030", "group": "calculator", "profile": {"salary": 3000000, "age": 34, "resident": true}, "expected": {"2024-25": [725400, 590200], "2025-26": [725400, 475800]}}
+{"id": "T0031", "group": "bands", "profile": {"salary": 49990, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0032", "group": "bands", "profile": {"salary": 49999, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0033", "group": "bands", "profile": {"salary": 50000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0034", "group": "bands", "profile": {"salary": 50001, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0035", "group": "bands", "profile": {"salary": 50004, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0036", "group": "bands", "profile": {"salary": 50005, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0037", "group": "bands", "profile": {"salary": 50010, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0038", "group": "bands", "profile": {"salary": 60000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0039", "group": "bands", "profile": {"salary": 550000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0040", "group": "bands", "profile": {"salary": 299990, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0041", "group": "bands", "profile": {"salary": 299999, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0042", "group": "bands", "profile": {"salary": 300000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0043", "group": "bands", "profile": {"salary": 300001, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0044", "group": "bands", "profile": {"salary": 300004, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0045", "group": "bands", "profile": {"salary": 300005, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0046", "group": "bands", "profile": {"salary": 300010, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0047", "group": "bands", "profile": {"salary": 310000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0048", "group": "bands", "profile": {"salary": 800000, "age": 34, "resident": true}, "expected": {"2024-25": [65000, 23400], "2025-26": [65000, 0]}}
+{"id": "T0049", "group": "bands", "profile": {"salary": 349990, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0050", "group": "bands", "profile": {"salary": 349999, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0051", "group": "bands", "profile": {"salary": 350000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0052", "group": "bands", "profile": {"salary": 350001, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0053", "group": "bands", "profile": {"salary": 350004, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0054", "group": "bands", "profile": {"salary": 350005, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0055", "group": "bands", "profile": {"salary": 350010, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0056", "group": "bands", "profile": {"salary": 360000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0057", "group": "bands", "profile": {"salary": 850000, "age": 34, "resident": true}, "expected": {"2024-25": [75400, 28600], "2025-26": [75400, 0]}}
+{"id": "T0058", "group": "bands", "profile": {"salary": 549990, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0059", "group": "bands", "profile": {"salary": 549999, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0060", "group": "bands", "profile": {"salary": 550000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0061", "group": "bands", "profile": {"salary": 550001, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0062", "group": "bands", "profile": {"salary": 550004, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0063", "group": "bands", "profile": {"salary": 550005, "age": 34, "resident": true}, "expected": {"2024-25": [13000, 0], "2025-26": [13000, 0]}}
+{"id": "T0064", "group": "bands", "profile": {"salary": 550010, "age": 34, "resident": true}, "expected": {"2024-25": [13000, 0], "2025-26": [13000, 0]}}
+{"id": "T0065", "group": "bands", "profile": {"salary": 560000, "age": 34, "resident": true}, "expected": {"2024-25": [15080, 0], "2025-26": [15080, 0]}}
+{"id": "T0066", "group": "bands", "profile": {"salary": 1050000, "age": 34, "resident": true}, "expected": {"2024-25": [117000, 49400], "2025-26": [117000, 0]}}
+{"id": "T0067", "group": "bands", "profile": {"salary": 1049990, "age": 34, "resident": true}, "expected": {"2024-25": [117000, 49400], "2025-26": [117000, 0]}}
+{"id": "T0068", "group": "bands", "profile": {"salary": 1049999, "age": 34, "resident": true}, "expected": {"2024-25": [117000, 49400], "2025-26": [117000, 0]}}
+{"id": "T0069", "group": "bands", "profile": {"salary": 1050000, "age": 34, "resident": true}, "expected": {"2024-25": [117000, 49400], "2025-26": [117000, 0]}}
+{"id": "T0070", "group": "bands", "profile": {"salary": 1050001, "age": 34, "resident": true}, "expected": {"2024-25": [117000, 49400], "2025-26": [117000, 0]}}
+{"id": "T0071", "group": "bands", "profile": {"salary": 1050004, "age": 34, "resident": true}, "expected": {"2024-25": [117000, 49400], "2025-26": [117000, 0]}}
+{"id": "T0072", "group": "bands", "profile": {"salary": 1050005, "age": 34, "resident": true}, "expected": {"2024-25": [117000, 49400], "2025-26": [117000, 0]}}
+{"id": "T0073", "group": "bands", "profile": {"salary": 1050010, "age": 34, "resident": true}, "expected": {"2024-25": [117000, 49400], "2025-26": [117000, 0]}}
+{"id": "T0074", "group": "bands", "profile": {"salary": 1060000, "age": 34, "resident": true}, "expected": {"2024-25": [120120, 50440], "2025-26": [120120, 0]}}
+{"id": "T0075", "group": "bands", "profile": {"salary": 1550000, "age": 34, "resident": true}, "expected": {"2024-25": [273000, 140400], "2025-26": [273000, 105300]}}
+{"id": "T0076", "group": "bands", "profile": {"salary": 5049990, "age": 34, "resident": true}, "expected": {"2024-25": [1365000, 1229800], "2025-26": [1365000, 1115400]}}
+{"id": "T0077", "group": "bands", "profile": {"salary": 5049999, "age": 34, "resident": true}, "expected": {"2024-25": [1365000, 1229800], "2025-26": [1365000, 1115400]}}
+{"id": "T0078", "group": "bands", "profile": {"salary": 5050000, "age": 34, "resident": true}, "expected": {"2024-25": [1365000, 1229800], "2025-26": [1365000, 1115400]}}
+{"id": "T0079", "group": "bands", "profile": {"salary": 5050001, "age": 34, "resident": true}, "expected": {"2024-25": [1365000, 1229800], "2025-26": [1365000, 1115400]}}
+{"id": "T0080", "group": "bands", "profile": {"salary": 5050004, "age": 34, "resident": true}, "expected": {"2024-25": [1365000, 1229800], "2025-26": [1365000, 1115400]}}
+{"id": "T0081", "group": "bands", "profile": {"salary": 5050005, "age": 34, "resident": true}, "expected": {"2024-25": [1365010, 1229800], "2025-26": [1365010, 1115400]}}
+{"id": "T0082", "group": "bands", "profile": {"salary": 5050010, "age": 34, "resident": true}, "expected": {"2024-25": [1365010, 1229800], "2025-26": [1365010, 1115400]}}
+{"id": "T0083", "group": "bands", "profile": {"salary": 5060000, "age": 34, "resident": true}, "expected": {"2024-25": [1375400, 1232920], "2025-26": [1375400, 1118520]}}
+{"id": "T0084", "group": "bands", "profile": {"salary": 5550000, "age": 34, "resident": true}, "expected": {"2024-25": [1673100, 1524380], "2025-26": [1673100, 1398540]}}
+{"id": "T0085", "group": "bands", "profile": {"salary": 10049990, "age": 34, "resident": true}, "expected": {"2024-25": [3217500, 3068780], "2025-26": [3217500, 2942940]}}
+{"id": "T0086", "group": "bands", "profile": {"salary": 10049999, "age": 34, "resident": true}, "expected": {"2024-25": [3217500, 3068780], "2025-26": [3217500, 2942940]}}
+{"id": "T0087", "group": "bands", "profile": {"salary": 10050000, "age": 34, "resident": true}, "expected": {"2024-25": [3217500, 3068780], "2025-26": [3217500, 2942940]}}
+{"id": "T0088", "group": "bands", "profile": {"salary": 10050001, "age": 34, "resident": true}, "expected": {"2024-25": [3217500, 3068780], "2025-26": [3217500, 2942940]}}
+{"id": "T0089", "group": "bands", "profile": {"salary": 10050004, "age": 34, "resident": true}, "expected": {"2024-25": [3217500, 3068780], "2025-26": [3217500, 2942940]}}
+{"id": "T0090", "group": "bands", "profile": {"salary": 10050005, "age": 34, "resident": true}, "expected": {"2024-25": [3217510, 3068780], "2025-26": [3217510, 2942940]}}
+{"id": "T0091", "group": "bands", "profile": {"salary": 10050010, "age": 34, "resident": true}, "expected": {"2024-25": [3217510, 3068780], "2025-26": [3217510, 2942940]}}
+{"id": "T0092", "group": "bands", "profile": {"salary": 10060000, "age": 34, "resident": true}, "expected": {"2024-25": [3227900, 3072210], "2025-26": [3227900, 2946370]}}
+{"id": "T0093", "group": "bands", "profile": {"salary": 10550000, "age": 34, "resident": true}, "expected": {"2024-25": [3543150, 3387670], "2025-26": [3543150, 3256110]}}
+{"id": "T0094", "group": "bands", "profile": {"salary": 20049990, "age": 34, "resident": true}, "expected": {"2024-25": [6951750, 6796270], "2025-26": [6951750, 6664710]}}
+{"id": "T0095", "group": "bands", "profile": {"salary": 20049999, "age": 34, "resident": true}, "expected": {"2024-25": [6951750, 6796270], "2025-26": [6951750, 6664710]}}
+{"id": "T0096", "group": "bands", "profile": {"salary": 20050000, "age": 34, "resident": true}, "expected": {"2024-25": [6951750, 6796270], "2025-26": [6951750, 6664710]}}
+{"id": "T0097", "group": "bands", "profile": {"salary": 20050001, "age": 34, "resident": true}, "expected": {"2024-25": [6951750, 6796270], "2025-26": [6951750, 6664710]}}
+{"id": "T0098", "group": "bands", "profile": {"salary": 20050004, "age": 34, "resident": true}, "expected": {"2024-25": [6951750, 6796270], "2025-26": [6951750, 6664710]}}
+{"id": "T0099", "group": "bands", "profile": {"salary": 20050005, "age": 34, "resident": true}, "expected": {"2024-25": [6951760, 6796270], "2025-26": [6951760, 6664710]}}
+{"id": "T0100", "group": "bands", "profile": {"salary": 20050010, "age": 34, "resident": true}, "expected": {"2024-25": [6951760, 6796270], "2025-26": [6951760, 6664710]}}
+{"id": "T0101", "group": "bands", "profile": {"salary": 20060000, "age": 34, "resident": true}, "expected": {"2024-25": [6962150, 6799860], "2025-26": [6962150, 6668300]}}
+{"id": "T0102", "group": "bands", "profile": {"salary": 20550000, "age": 34, "resident": true}, "expected": {"2024-25": [7471750, 7299240], "2025-26": [7471750, 7167680]}}
+{"id": "T0103", "group": "bands", "profile": {"salary": 50049990, "age": 34, "resident": true}, "expected": {"2024-25": [19256250, 19087250], "2025-26": [19256250, 18944250]}}
+{"id": "T0104", "group": "bands", "profile": {"salary": 50049999, "age": 34, "resident": true}, "expected": {"2024-25": [19256250, 19087250], "2025-26": [19256250, 18944250]}}
+{"id": "T0105", "group": "bands", "profile": {"salary": 50050000, "age": 34, "resident": true}, "expected": {"2024-25": [19256250, 19087250], "2025-26": [19256250, 18944250]}}
+{"id": "T0106", "group": "bands", "profile": {"salary": 50050001, "age": 34, "resident": true}, "expected": {"2024-25": [19256250, 19087250], "2025-26": [19256250, 18944250]}}
+{"id": "T0107", "group": "bands", "profile": {"salary": 50050004, "age": 34, "resident": true}, "expected": {"2024-25": [19256250, 19087250], "2025-26": [19256250, 18944250]}}
+{"id": "T0108", "group": "bands", "profile": {"salary": 50050005, "age": 34, "resident": true}, "expected": {"2024-25": [19256260, 19087250], "2025-26": [19256260, 18944250]}}
+{"id": "T0109", "group": "bands", "profile": {"salary": 50050010, "age": 34, "resident": true}, "expected": {"2024-25": [19256260, 19087250], "2025-26": [19256260, 18944250]}}
+{"id": "T0110", "group": "bands", "profile": {"salary": 50060000, "age": 34, "resident": true}, "expected": {"2024-25": [19266650, 19091150], "2025-26": [19266650, 18948150]}}
+{"id": "T0111", "group": "bands", "profile": {"salary": 50550000, "age": 34, "resident": true}, "expected": {"2024-25": [19776250, 19282250], "2025-26": [19776250, 19139250]}}
+{"id": "T0112", "group": "bands", "profile": {"salary": 74990, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0113", "group": "bands", "profile": {"salary": 74999, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0114", "group": "bands", "profile": {"salary": 75000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0115", "group": "bands", "profile": {"salary": 75001, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0116", "group": "bands", "profile": {"salary": 75004, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0117", "group": "bands", "profile": {"salary": 75005, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0118", "group": "bands", "profile": {"salary": 75010, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0119", "group": "bands", "profile": {"salary": 85000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0120", "group": "bands", "profile": {"salary": 575000, "age": 34, "resident": true}, "expected": {"2024-25": [18200, 0], "2025-26": [18200, 0]}}
+{"id": "T0121", "group": "bands", "profile": {"salary": 374990, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0122", "group": "bands", "profile": {"salary": 374999, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0123", "group": "bands", "profile": {"salary": 375000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0124", "group": "bands", "profile": {"salary": 375001, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0125", "group": "bands", "profile": {"salary": 375004, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0126", "group": "bands", "profile": {"salary": 375005, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0127", "group": "bands", "profile": {"salary": 375010, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0128", "group": "bands", "profile": {"salary": 385000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0129", "group": "bands", "profile": {"salary": 875000, "age": 34, "resident": true}, "expected": {"2024-25": [80600, 31200], "2025-26": [80600, 0]}}
+{"id": "T0130", "group": "bands", "profile": {"salary": 474990, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0131", "group": "bands", "profile": {"salary": 474999, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0132", "group": "bands", "profile": {"salary": 475000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0133", "group": "bands", "profile": {"salary": 475001, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0134", "group": "bands", "profile": {"salary": 475004, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0135", "group": "bands", "profile": {"salary": 475005, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0136", "group": "bands", "profile": {"salary": 475010, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0137", "group": "bands", "profile": {"salary": 485000, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0138", "group": "bands", "profile": {"salary": 975000, "age": 34, "resident": true}, "expected": {"2024-25": [101400, 41600], "2025-26": [101400, 0]}}
+{"id": "T0139", "group": "bands", "profile": {"salary": 774990, "age": 34, "resident": true}, "expected": {"2024-25": [59800, 0], "2025-26": [59800, 0]}}
+{"id": "T0140", "group": "bands", "profile": {"salary": 774999, "age": 34, "resident": true}, "expected": {"2024-25": [59800, 0], "2025-26": [59800, 0]}}
+{"id": "T0141", "group": "bands", "profile": {"salary": 775000, "age": 34, "resident": true}, "expected": {"2024-25": [59800, 0], "2025-26": [59800, 0]}}
+{"id": "T0142", "group": "bands", "profile": {"salary": 775001, "age": 34, "resident": true}, "expected": {"2024-25": [59800, 0], "2025-26": [59800, 0]}}
+{"id": "T0143", "group": "bands", "profile": {"salary": 775004, "age": 34, "resident": true}, "expected": {"2024-25": [59800, 0], "2025-26": [59800, 0]}}
+{"id": "T0144", "group": "bands", "profile": {"salary": 775005, "age": 34, "resident": true}, "expected": {"2024-25": [59800, 10], "2025-26": [59800, 0]}}
+{"id": "T0145", "group": "bands", "profile": {"salary": 775010, "age": 34, "resident": true}, "expected": {"2024-25": [59800, 10], "2025-26": [59800, 0]}}
+{"id": "T0146", "group": "bands", "profile": {"salary": 785000, "age": 34, "resident": true}, "expected": {"2024-25": [61880, 10400], "2025-26": [61880, 0]}}
+{"id": "T0147", "group": "bands", "profile": {"salary": 1275000, "age": 34, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 0]}}
+{"id": "T0148", "group": "bands", "profile": {"salary": 874990, "age": 34, "resident": true}, "expected": {"2024-25": [80600, 31200], "2025-26": [80600, 0]}}
+{"id": "T0149", "group": "bands", "profile": {"salary": 874999, "age": 34, "resident": true}, "expected": {"2024-25": [80600, 31200], "2025-26": [80600, 0]}}
+{"id": "T0150", "group": "bands", "profile": {"salary": 875000, "age": 34, "resident": true}, "expected": {"2024-25": [80600, 31200], "2025-26": [80600, 0]}}
+{"id": "T0151", "group": "bands", "profile": {"salary": 875001, "age": 34, "resident": true}, "expected": {"2024-25": [80600, 31200], "2025-26": [80600, 0]}}
+{"id": "T0152", "group": "bands", "profile": {"salary": 875004, "age": 34, "resident": true}, "expected": {"2024-25": [80600, 31200], "2025-26": [80600, 0]}}
+{"id": "T0153", "group": "bands", "profile": {"salary": 875005, "age": 34, "resident": true}, "expected": {"2024-25": [80600, 31200], "2025-26": [80600, 0]}}
+{"id": "T0154", "group": "bands", "profile": {"salary": 875010, "age": 34, "resident": true}, "expected": {"2024-25": [80600, 31200], "2025-26": [80600, 0]}}
+{"id": "T0155", "group": "bands", "profile": {"salary": 885000, "age": 34, "resident": true}, "expected": {"2024-25": [82680, 32240], "2025-26": [82680, 0]}}
+{"id": "T0156", "group": "bands", "profile": {"salary": 1375000, "age": 34, "resident": true}, "expected": {"2024-25": [218400, 104000], "2025-26": [218400, 78000]}}
+{"id": "T0157", "group": "bands", "profile": {"salary": 1074990, "age": 34, "resident": true}, "expected": {"2024-25": [124800, 52000], "2025-26": [124800, 0]}}
+{"id": "T0158", "group": "bands", "profile": {"salary": 1074999, "age": 34, "resident": true}, "expected": {"2024-25": [124800, 52000], "2025-26": [124800, 0]}}
+{"id": "T0159", "group": "bands", "profile": {"salary": 1075000, "age": 34, "resident": true}, "expected": {"2024-25": [124800, 52000], "2025-26": [124800, 0]}}
+{"id": "T0160", "group": "bands", "profile": {"salary": 1075001, "age": 34, "resident": true}, "expected": {"2024-25": [124800, 52000], "2025-26": [124800, 0]}}
+{"id": "T0161", "group": "bands", "profile": {"salary": 1075004, "age": 34, "resident": true}, "expected": {"2024-25": [124800, 52000], "2025-26": [124800, 0]}}
+{"id": "T0162", "group": "bands", "profile": {"salary": 1075005, "age": 34, "resident": true}, "expected": {"2024-25": [124800, 52000], "2025-26": [124800, 0]}}
+{"id": "T0163", "group": "bands", "profile": {"salary": 1075010, "age": 34, "resident": true}, "expected": {"2024-25": [124800, 52000], "2025-26": [124800, 0]}}
+{"id": "T0164", "group": "bands", "profile": {"salary": 1085000, "age": 34, "resident": true}, "expected": {"2024-25": [127920, 53560], "2025-26": [127920, 0]}}
+{"id": "T0165", "group": "bands", "profile": {"salary": 1575000, "age": 34, "resident": true}, "expected": {"2024-25": [280800, 145600], "2025-26": [280800, 109200]}}
+{"id": "T0166", "group": "bands", "profile": {"salary": 1274990, "age": 34, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 0]}}
+{"id": "T0167", "group": "bands", "profile": {"salary": 1274999, "age": 34, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 0]}}
+{"id": "T0168", "group": "bands", "profile": {"salary": 1275000, "age": 34, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 0]}}
+{"id": "T0169", "group": "bands", "profile": {"salary": 1275001, "age": 34, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 0]}}
+{"id": "T0170", "group": "bands", "profile": {"salary": 1275004, "age": 34, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 0]}}
+{"id": "T0171", "group": "bands", "profile": {"salary": 1275005, "age": 34, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 10]}}
+{"id": "T0172", "group": "bands", "profile": {"salary": 1275010, "age": 34, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 10]}}
+{"id": "T0173", "group": "bands", "profile": {"salary": 1285000, "age": 34, "resident": true}, "expected": {"2024-25": [190320, 85280], "2025-26": [190320, 10400]}}
+{"id": "T0174", "group": "bands", "profile": {"salary": 1775000, "age": 34, "resident": true}, "expected": {"2024-25": [343200, 208000], "2025-26": [343200, 145600]}}
+{"id": "T0175", "group": "bands", "profile": {"salary": 1574990, "age": 34, "resident": true}, "expected": {"2024-25": [280800, 145600], "2025-26": [280800, 109200]}}
+{"id": "T0176", "group": "bands", "profile": {"salary": 1574999, "age": 34, "resident": true}, "expected": {"2024-25": [280800, 145600], "2025-26": [280800, 109200]}}
+{"id": "T0177", "group": "bands", "profile": {"salary": 1575000, "age": 34, "resident": true}, "expected": {"2024-25": [280800, 145600], "2025-26": [280800, 109200]}}
+{"id": "T0178", "group": "bands", "profile": {"salary": 1575001, "age": 34, "resident": true}, "expected": {"2024-25": [280800, 145600], "2025-26": [280800, 109200]}}
+{"id": "T0179", "group": "bands", "profile": {"salary": 1575004, "age": 34, "resident": true}, "expected": {"2024-25": [280800, 145600], "2025-26": [280800, 109200]}}
+{"id": "T0180", "group": "bands", "profile": {"salary": 1575005, "age": 34, "resident": true}, "expected": {"2024-25": [280800, 145600], "2025-26": [280800, 109200]}}
+{"id": "T0181", "group": "bands", "profile": {"salary": 1575010, "age": 34, "resident": true}, "expected": {"2024-25": [280800, 145600], "2025-26": [280800, 109200]}}
+{"id": "T0182", "group": "bands", "profile": {"salary": 1585000, "age": 34, "resident": true}, "expected": {"2024-25": [283920, 148720], "2025-26": [283920, 110760]}}
+{"id": "T0183", "group": "bands", "profile": {"salary": 2075000, "age": 34, "resident": true}, "expected": {"2024-25": [436800, 301600], "2025-26": [436800, 208000]}}
+{"id": "T0184", "group": "bands", "profile": {"salary": 1674990, "age": 34, "resident": true}, "expected": {"2024-25": [312000, 176800], "2025-26": [312000, 124800]}}
+{"id": "T0185", "group": "bands", "profile": {"salary": 1674999, "age": 34, "resident": true}, "expected": {"2024-25": [312000, 176800], "2025-26": [312000, 124800]}}
+{"id": "T0186", "group": "bands", "profile": {"salary": 1675000, "age": 34, "resident": true}, "expected": {"2024-25": [312000, 176800], "2025-26": [312000, 124800]}}
+{"id": "T0187", "group": "bands", "profile": {"salary": 1675001, "age": 34, "resident": true}, "expected": {"2024-25": [312000, 176800], "2025-26": [312000, 124800]}}
+{"id": "T0188", "group": "bands", "profile": {"salary": 1675004, "age": 34, "resident": true}, "expected": {"2024-25": [312000, 176800], "2025-26": [312000, 124800]}}
+{"id": "T0189", "group": "bands", "profile": {"salary": 1675005, "age": 34, "resident": true}, "expected": {"2024-25": [312000, 176800], "2025-26": [312000, 124800]}}
+{"id": "T0190", "group": "bands", "profile": {"salary": 1675010, "age": 34, "resident": true}, "expected": {"2024-25": [312000, 176800], "2025-26": [312000, 124800]}}
+{"id": "T0191", "group": "bands", "profile": {"salary": 1685000, "age": 34, "resident": true}, "expected": {"2024-25": [315120, 179920], "2025-26": [315120, 126880]}}
+{"id": "T0192", "group": "bands", "profile": {"salary": 2175000, "age": 34, "resident": true}, "expected": {"2024-25": [468000, 332800], "2025-26": [468000, 234000]}}
+{"id": "T0193", "group": "bands", "profile": {"salary": 2074990, "age": 34, "resident": true}, "expected": {"2024-25": [436800, 301600], "2025-26": [436800, 208000]}}
+{"id": "T0194", "group": "bands", "profile": {"salary": 2074999, "age": 34, "resident": true}, "expected": {"2024-25": [436800, 301600], "2025-26": [436800, 208000]}}
+{"id": "T0195", "group": "bands", "profile": {"salary": 2075000, "age": 34, "resident": true}, "expected": {"2024-25": [436800, 301600], "2025-26": [436800, 208000]}}
+{"id": "T0196", "group": "bands", "profile": {"salary": 2075001, "age": 34, "resident": true}, "expected": {"2024-25": [436800, 301600], "2025-26": [436800, 208000]}}
+{"id": "T0197", "group": "bands", "profile": {"salary": 2075004, "age": 34, "resident": true}, "expected": {"2024-25": [436800, 301600], "2025-26": [436800, 208000]}}
+{"id": "T0198", "group": "bands", "profile": {"salary": 2075005, "age": 34, "resident": true}, "expected": {"2024-25": [436800, 301600], "2025-26": [436800, 208000]}}
+{"id": "T0199", "group": "bands", "profile": {"salary": 2075010, "age": 34, "resident": true}, "expected": {"2024-25": [436800, 301600], "2025-26": [436800, 208000]}}
+{"id": "T0200", "group": "bands", "profile": {"salary": 2085000, "age": 34, "resident": true}, "expected": {"2024-25": [439920, 304720], "2025-26": [439920, 210600]}}
+{"id": "T0201", "group": "bands", "profile": {"salary": 2575000, "age": 34, "resident": true}, "expected": {"2024-25": [592800, 457600], "2025-26": [592800, 343200]}}
+{"id": "T0202", "group": "bands", "profile": {"salary": 2474990, "age": 34, "resident": true}, "expected": {"2024-25": [561600, 426400], "2025-26": [561600, 312000]}}
+{"id": "T0203", "group": "bands", "profile": {"salary": 2474999, "age": 34, "resident": true}, "expected": {"2024-25": [561600, 426400], "2025-26": [561600, 312000]}}
+{"id": "T0204", "group": "bands", "profile": {"salary": 2475000, "age": 34, "resident": true}, "expected": {"2024-25": [561600, 426400], "2025-26": [561600, 312000]}}
+{"id": "T0205", "group": "bands", "profile": {"salary": 2475001, "age": 34, "resident": true}, "expected": {"2024-25": [561600, 426400], "2025-26": [561600, 312000]}}
+{"id": "T0206", "group": "bands", "profile": {"salary": 2475004, "age": 34, "resident": true}, "expected": {"2024-25": [561600, 426400], "2025-26": [561600, 312000]}}
+{"id": "T0207", "group": "bands", "profile": {"salary": 2475005, "age": 34, "resident": true}, "expected": {"2024-25": [561600, 426400], "2025-26": [561600, 312000]}}
+{"id": "T0208", "group": "bands", "profile": {"salary": 2475010, "age": 34, "resident": true}, "expected": {"2024-25": [561600, 426400], "2025-26": [561600, 312000]}}
+{"id": "T0209", "group": "bands", "profile": {"salary": 2485000, "age": 34, "resident": true}, "expected": {"2024-25": [564720, 429520], "2025-26": [564720, 315120]}}
+{"id": "T0210", "group": "bands", "profile": {"salary": 2975000, "age": 34, "resident": true}, "expected": {"2024-25": [717600, 582400], "2025-26": [717600, 468000]}}
+{"id": "T0211", "group": "bands", "profile": {"salary": 797210, "age": 34, "resident": true}, "expected": {"2024-25": [64420, 23100], "2025-26": [64420, 0]}}
+{"id": "T0212", "group": "bands", "profile": {"salary": 797219, "age": 34, "resident": true}, "expected": {"2024-25": [64420, 23110], "2025-26": [64420, 0]}}
+{"id": "T0213", "group": "bands", "profile": {"salary": 797220, "age": 34, "resident": true}, "expected": {"2024-25": [64420, 23110], "2025-26": [64420, 0]}}
+{"id": "T0214", "group": "bands", "profile": {"salary": 797221, "age": 34, "resident": true}, "expected": {"2024-25": [64420, 23110], "2025-26": [64420, 0]}}
+{"id": "T0215", "group": "bands", "profile": {"salary": 797224, "age": 34, "resident": true}, "expected": {"2024-25": [64420, 23110], "2025-26": [64420, 0]}}
+{"id": "T0216", "group": "bands", "profile": {"salary": 797225, "age": 34, "resident": true}, "expected": {"2024-25": [64420, 23110], "2025-26": [64420, 0]}}
+{"id": "T0217", "group": "bands", "profile": {"salary": 797230, "age": 34, "resident": true}, "expected": {"2024-25": [64420, 23110], "2025-26": [64420, 0]}}
+{"id": "T0218", "group": "bands", "profile": {"salary": 807220, "age": 34, "resident": true}, "expected": {"2024-25": [66500, 24150], "2025-26": [66500, 0]}}
+{"id": "T0219", "group": "bands", "profile": {"salary": 1297220, "age": 34, "resident": true}, "expected": {"2024-25": [194130, 87820], "2025-26": [194130, 23110]}}
+{"id": "T0220", "group": "bands", "profile": {"salary": 1345578, "age": 34, "resident": true}, "expected": {"2024-25": [209220, 97880], "2025-26": [209220, 73400]}}
+{"id": "T0221", "group": "bands", "profile": {"salary": 1345587, "age": 34, "resident": true}, "expected": {"2024-25": [209220, 97880], "2025-26": [209220, 73410]}}
+{"id": "T0222", "group": "bands", "profile": {"salary": 1345588, "age": 34, "resident": true}, "expected": {"2024-25": [209220, 97880], "2025-26": [209220, 73410]}}
+{"id": "T0223", "group": "bands", "profile": {"salary": 1345589, "age": 34, "resident": true}, "expected": {"2024-25": [209220, 97880], "2025-26": [209220, 73410]}}
+{"id": "T0224", "group": "bands", "profile": {"salary": 1345592, "age": 34, "resident": true}, "expected": {"2024-25": [209220, 97880], "2025-26": [209220, 73410]}}
+{"id": "T0225", "group": "bands", "profile": {"salary": 1345593, "age": 34, "resident": true}, "expected": {"2024-25": [209220, 97880], "2025-26": [209220, 73410]}}
+{"id": "T0226", "group": "bands", "profile": {"salary": 1345598, "age": 34, "resident": true}, "expected": {"2024-25": [209230, 97880], "2025-26": [209230, 73410]}}
+{"id": "T0227", "group": "bands", "profile": {"salary": 1355588, "age": 34, "resident": true}, "expected": {"2024-25": [212340, 99960], "2025-26": [212340, 74970]}}
+{"id": "T0228", "group": "bands", "profile": {"salary": 1845588, "age": 34, "resident": true}, "expected": {"2024-25": [365220, 230020], "2025-26": [365220, 160280]}}
+{"id": "T0229", "group": "bands", "profile": {"salary": 5074990, "age": 34, "resident": true}, "expected": {"2024-25": [1390990, 1237600], "2025-26": [1390990, 1123200]}}
+{"id": "T0230", "group": "bands", "profile": {"salary": 5074999, "age": 34, "resident": true}, "expected": {"2024-25": [1391000, 1237600], "2025-26": [1391000, 1123200]}}
+{"id": "T0231", "group": "bands", "profile": {"salary": 5075000, "age": 34, "resident": true}, "expected": {"2024-25": [1391000, 1237600], "2025-26": [1391000, 1123200]}}
+{"id": "T0232", "group": "bands", "profile": {"salary": 5075001, "age": 34, "resident": true}, "expected": {"2024-25": [1391000, 1237600], "2025-26": [1391000, 1123200]}}
+{"id": "T0233", "group": "bands", "profile": {"salary": 5075004, "age": 34, "resident": true}, "expected": {"2024-25": [1391000, 1237600], "2025-26": [1391000, 1123200]}}
+{"id": "T0234", "group": "bands", "profile": {"salary": 5075005, "age": 34, "resident": true}, "expected": {"2024-25": [1391010, 1237610], "2025-26": [1391010, 1123210]}}
+{"id": "T0235", "group": "bands", "profile": {"salary": 5075010, "age": 34, "resident": true}, "expected": {"2024-25": [1391010, 1237610], "2025-26": [1391010, 1123210]}}
+{"id": "T0236", "group": "bands", "profile": {"salary": 5085000, "age": 34, "resident": true}, "expected": {"2024-25": [1401400, 1248000], "2025-26": [1401400, 1133600]}}
+{"id": "T0237", "group": "bands", "profile": {"salary": 5575000, "age": 34, "resident": true}, "expected": {"2024-25": [1681680, 1532960], "2025-26": [1681680, 1407120]}}
+{"id": "T0238", "group": "bands", "profile": {"salary": 10074990, "age": 34, "resident": true}, "expected": {"2024-25": [3243490, 3077360], "2025-26": [3243490, 2951520]}}
+{"id": "T0239", "group": "bands", "profile": {"salary": 10074999, "age": 34, "resident": true}, "expected": {"2024-25": [3243500, 3077360], "2025-26": [3243500, 2951520]}}
+{"id": "T0240", "group": "bands", "profile": {"salary": 10075000, "age": 34, "resident": true}, "expected": {"2024-25": [3243500, 3077360], "2025-26": [3243500, 2951520]}}
+{"id": "T0241", "group": "bands", "profile": {"salary": 10075001, "age": 34, "resident": true}, "expected": {"2024-25": [3243500, 3077360], "2025-26": [3243500, 2951520]}}
+{"id": "T0242", "group": "bands", "profile": {"salary": 10075004, "age": 34, "resident": true}, "expected": {"2024-25": [3243500, 3077360], "2025-26": [3243500, 2951520]}}
+{"id": "T0243", "group": "bands", "profile": {"salary": 10075005, "age": 34, "resident": true}, "expected": {"2024-25": [3243510, 3077370], "2025-26": [3243510, 2951530]}}
+{"id": "T0244", "group": "bands", "profile": {"salary": 10075010, "age": 34, "resident": true}, "expected": {"2024-25": [3243510, 3077370], "2025-26": [3243510, 2951530]}}
+{"id": "T0245", "group": "bands", "profile": {"salary": 10085000, "age": 34, "resident": true}, "expected": {"2024-25": [3253900, 3087760], "2025-26": [3253900, 2961920]}}
+{"id": "T0246", "group": "bands", "profile": {"salary": 10575000, "age": 34, "resident": true}, "expected": {"2024-25": [3552120, 3396640], "2025-26": [3552120, 3265080]}}
+{"id": "T0247", "group": "bands", "profile": {"salary": 20074990, "age": 34, "resident": true}, "expected": {"2024-25": [6977740, 6805240], "2025-26": [6977740, 6673680]}}
+{"id": "T0248", "group": "bands", "profile": {"salary": 20074999, "age": 34, "resident": true}, "expected": {"2024-25": [6977750, 6805240], "2025-26": [6977750, 6673680]}}
+{"id": "T0249", "group": "bands", "profile": {"salary": 20075000, "age": 34, "resident": true}, "expected": {"2024-25": [6977750, 6805240], "2025-26": [6977750, 6673680]}}
+{"id": "T0250", "group": "bands", "profile": {"salary": 20075001, "age": 34, "resident": true}, "expected": {"2024-25": [6977750, 6805240], "2025-26": [6977750, 6673680]}}
+{"id": "T0251", "group": "bands", "profile": {"salary": 20075004, "age": 34, "resident": true}, "expected": {"2024-25": [6977750, 6805240], "2025-26": [6977750, 6673680]}}
+{"id": "T0252", "group": "bands", "profile": {"salary": 20075005, "age": 34, "resident": true}, "expected": {"2024-25": [6977760, 6805250], "2025-26": [6977760, 6673690]}}
+{"id": "T0253", "group": "bands", "profile": {"salary": 20075010, "age": 34, "resident": true}, "expected": {"2024-25": [6977760, 6805250], "2025-26": [6977760, 6673690]}}
+{"id": "T0254", "group": "bands", "profile": {"salary": 20085000, "age": 34, "resident": true}, "expected": {"2024-25": [6988150, 6815640], "2025-26": [6988150, 6684080]}}
+{"id": "T0255", "group": "bands", "profile": {"salary": 20575000, "age": 34, "resident": true}, "expected": {"2024-25": [7497750, 7325240], "2025-26": [7497750, 7193680]}}
+{"id": "T0256", "group": "bands", "profile": {"salary": 50074990, "age": 34, "resident": true}, "expected": {"2024-25": [19282240, 19097000], "2025-26": [19282240, 18954000]}}
+{"id": "T0257", "group": "bands", "profile": {"salary": 50074999, "age": 34, "resident": true}, "expected": {"2024-25": [19282250, 19097000], "2025-26": [19282250, 18954000]}}
+{"id": "T0258", "group": "bands", "profile": {"salary": 50075000, "age": 34, "resident": true}, "expected": {"2024-25": [19282250, 19097000], "2025-26": [19282250, 18954000]}}
+{"id": "T0259", "group": "bands", "profile": {"salary": 50075001, "age": 34, "resident": true}, "expected": {"2024-25": [19282250, 19097000], "2025-26": [19282250, 18954000]}}
+{"id": "T0260", "group": "bands", "profile": {"salary": 50075004, "age": 34, "resident": true}, "expected": {"2024-25": [19282250, 19097000], "2025-26": [19282250, 18954000]}}
+{"id": "T0261", "group": "bands", "profile": {"salary": 50075005, "age": 34, "resident": true}, "expected": {"2024-25": [19282260, 19097000], "2025-26": [19282260, 18954000]}}
+{"id": "T0262", "group": "bands", "profile": {"salary": 50075010, "age": 34, "resident": true}, "expected": {"2024-25": [19282260, 19097000], "2025-26": [19282260, 18954000]}}
+{"id": "T0263", "group": "bands", "profile": {"salary": 50085000, "age": 34, "resident": true}, "expected": {"2024-25": [19292650, 19100900], "2025-26": [19292650, 18957900]}}
+{"id": "T0264", "group": "bands", "profile": {"salary": 50575000, "age": 34, "resident": true}, "expected": {"2024-25": [19802250, 19292000], "2025-26": [19802250, 19149000]}}
+{"id": "T0265", "group": "age", "profile": {"salary": 350000, "age": 59, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0266", "group": "age", "profile": {"salary": 550000, "age": 59, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0267", "group": "age", "profile": {"salary": 550010, "age": 59, "resident": true}, "expected": {"2024-25": [13000, 0], "2025-26": [13000, 0]}}
+{"id": "T0268", "group": "age", "profile": {"salary": 775000, "age": 59, "resident": true}, "expected": {"2024-25": [59800, 0], "2025-26": [59800, 0]}}
+{"id": "T0269", "group": "age", "profile": {"salary": 1275000, "age": 59, "resident": true}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 0]}}
+{"id": "T0270", "group": "age", "profile": {"salary": 5050010, "age": 59, "resident": true}, "expected": {"2024-25": [1365010, 1229800], "2025-26": [1365010, 1115400]}}
+{"id": "T0271", "group": "age", "profile": {"salary": 350000, "age": 59, "resident": false}, "expected": {"2024-25": [2600, 0], "2025-26": [2600, 0]}}
+{"id": "T0272", "group": "age", "profile": {"salary": 550000, "age": 59, "resident": false}, "expected": {"2024-25": [13000, 9100], "2025-26": [13000, 3900]}}
+{"id": "T0273", "group": "age", "profile": {"salary": 550010, "age": 59, "resident": false}, "expected": {"2024-25": [13000, 9100], "2025-26": [13000, 3900]}}
+{"id": "T0274", "group": "age", "profile": {"salary": 775000, "age": 59, "resident": false}, "expected": {"2024-25": [59800, 20800], "2025-26": [59800, 15600]}}
+{"id": "T0275", "group": "age", "profile": {"salary": 1275000, "age": 59, "resident": false}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 62400]}}
+{"id": "T0276", "group": "age", "profile": {"salary": 5050010, "age": 59, "resident": false}, "expected": {"2024-25": [1365010, 1229800], "2025-26": [1365010, 1115400]}}
+{"id": "T0277", "group": "age", "profile": {"salary": 350000, "age": 60, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0278", "group": "age", "profile": {"salary": 550000, "age": 60, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0279", "group": "age", "profile": {"salary": 550010, "age": 60, "resident": true}, "expected": {"2024-25": [10400, 0], "2025-26": [10400, 0]}}
+{"id": "T0280", "group": "age", "profile": {"salary": 775000, "age": 60, "resident": true}, "expected": {"2024-25": [57200, 0], "2025-26": [57200, 0]}}
+{"id": "T0281", "group": "age", "profile": {"salary": 1275000, "age": 60, "resident": true}, "expected": {"2024-25": [184600, 83200], "2025-26": [184600, 0]}}
+{"id": "T0282", "group": "age", "profile": {"salary": 5050010, "age": 60, "resident": true}, "expected": {"2024-25": [1362410, 1229800], "2025-26": [1362410, 1115400]}}
+{"id": "T0283", "group": "age", "profile": {"salary": 350000, "age": 60, "resident": false}, "expected": {"2024-25": [2600, 0], "2025-26": [2600, 0]}}
+{"id": "T0284", "group": "age", "profile": {"salary": 550000, "age": 60, "resident": false}, "expected": {"2024-25": [13000, 9100], "2025-26": [13000, 3900]}}
+{"id": "T0285", "group": "age", "profile": {"salary": 550010, "age": 60, "resident": false}, "expected": {"2024-25": [13000, 9100], "2025-26": [13000, 3900]}}
+{"id": "T0286", "group": "age", "profile": {"salary": 775000, "age": 60, "resident": false}, "expected": {"2024-25": [59800, 20800], "2025-26": [59800, 15600]}}
+{"id": "T0287", "group": "age", "profile": {"salary": 1275000, "age": 60, "resident": false}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 62400]}}
+{"id": "T0288", "group": "age", "profile": {"salary": 5050010, "age": 60, "resident": false}, "expected": {"2024-25": [1365010, 1229800], "2025-26": [1365010, 1115400]}}
+{"id": "T0289", "group": "age", "profile": {"salary": 350000, "age": 79, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0290", "group": "age", "profile": {"salary": 550000, "age": 79, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0291", "group": "age", "profile": {"salary": 550010, "age": 79, "resident": true}, "expected": {"2024-25": [10400, 0], "2025-26": [10400, 0]}}
+{"id": "T0292", "group": "age", "profile": {"salary": 775000, "age": 79, "resident": true}, "expected": {"2024-25": [57200, 0], "2025-26": [57200, 0]}}
+{"id": "T0293", "group": "age", "profile": {"salary": 1275000, "age": 79, "resident": true}, "expected": {"2024-25": [184600, 83200], "2025-26": [184600, 0]}}
+{"id": "T0294", "group": "age", "profile": {"salary": 5050010, "age": 79, "resident": true}, "expected": {"2024-25": [1362410, 1229800], "2025-26": [1362410, 1115400]}}
+{"id": "T0295", "group": "age", "profile": {"salary": 350000, "age": 79, "resident": false}, "expected": {"2024-25": [2600, 0], "2025-26": [2600, 0]}}
+{"id": "T0296", "group": "age", "profile": {"salary": 550000, "age": 79, "resident": false}, "expected": {"2024-25": [13000, 9100], "2025-26": [13000, 3900]}}
+{"id": "T0297", "group": "age", "profile": {"salary": 550010, "age": 79, "resident": false}, "expected": {"2024-25": [13000, 9100], "2025-26": [13000, 3900]}}
+{"id": "T0298", "group": "age", "profile": {"salary": 775000, "age": 79, "resident": false}, "expected": {"2024-25": [59800, 20800], "2025-26": [59800, 15600]}}
+{"id": "T0299", "group": "age", "profile": {"salary": 1275000, "age": 79, "resident": false}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 62400]}}
+{"id": "T0300", "group": "age", "profile": {"salary": 5050010, "age": 79, "resident": false}, "expected": {"2024-25": [1365010, 1229800], "2025-26": [1365010, 1115400]}}
+{"id": "T0301", "group": "age", "profile": {"salary": 350000, "age": 80, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0302", "group": "age", "profile": {"salary": 550000, "age": 80, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0303", "group": "age", "profile": {"salary": 550010, "age": 80, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0304", "group": "age", "profile": {"salary": 775000, "age": 80, "resident": true}, "expected": {"2024-25": [46800, 0], "2025-26": [46800, 0]}}
+{"id": "T0305", "group": "age", "profile": {"salary": 1275000, "age": 80, "resident": true}, "expected": {"2024-25": [174200, 83200], "2025-26": [174200, 0]}}
+{"id": "T0306", "group": "age", "profile": {"salary": 5050010, "age": 80, "resident": true}, "expected": {"2024-25": [1352010, 1229800], "2025-26": [1352010, 1115400]}}
+{"id": "T0307", "group": "age", "profile": {"salary": 350000, "age": 80, "resident": false}, "expected": {"2024-25": [2600, 0], "2025-26": [2600, 0]}}
+{"id": "T0308", "group": "age", "profile": {"salary": 550000, "age": 80, "resident": false}, "expected": {"2024-25": [13000, 9100], "2025-26": [13000, 3900]}}
+{"id": "T0309", "group": "age", "profile": {"salary": 550010, "age": 80, "resident": false}, "expected": {"2024-25": [13000, 9100], "2025-26": [13000, 3900]}}
+{"id": "T0310", "group": "age", "profile": {"salary": 775000, "age": 80, "resident": false}, "expected": {"2024-25": [59800, 20800], "2025-26": [59800, 15600]}}
+{"id": "T0311", "group": "age", "profile": {"salary": 1275000, "age": 80, "resident": false}, "expected": {"2024-25": [187200, 83200], "2025-26": [187200, 62400]}}
+{"id": "T0312", "group": "age", "profile": {"salary": 5050010, "age": 80, "resident": false}, "expected": {"2024-25": [1365010, 1229800], "2025-26": [1365010, 1115400]}}
+{"id": "T0313", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "c": 149900}, "expected": {"2024-25": [319830, 231400], "2025-26": [319830, 161200]}}
+{"id": "T0314", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "c": 149999}, "expected": {"2024-25": [319800, 231400], "2025-26": [319800, 161200]}}
+{"id": "T0315", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "c": 150000}, "expected": {"2024-25": [319800, 231400], "2025-26": [319800, 161200]}}
+{"id": "T0316", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "c": 150001}, "expected": {"2024-25": [319800, 231400], "2025-26": [319800, 161200]}}
+{"id": "T0317", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "c": 150100}, "expected": {"2024-25": [319800, 231400], "2025-26": [319800, 161200]}}
+{"id": "T0318", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "nps": 49900}, "expected": {"2024-25": [351030, 231400], "2025-26": [351030, 161200]}}
+{"id": "T0319", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "nps": 49999}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0320", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "nps": 50000}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0321", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "nps": 50001}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0322", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "nps": 50100}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0323", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 199900, "limited": false}, "expected": {"2024-25": [304230, 231400], "2025-26": [304230, 161200]}}
+{"id": "T0324", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 199999, "limited": false}, "expected": {"2024-25": [304200, 231400], "2025-26": [304200, 161200]}}
+{"id": "T0325", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 200000, "limited": false}, "expected": {"2024-25": [304200, 231400], "2025-26": [304200, 161200]}}
+{"id": "T0326", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 200001, "limited": false}, "expected": {"2024-25": [304200, 231400], "2025-26": [304200, 161200]}}
+{"id": "T0327", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 200100, "limited": false}, "expected": {"2024-25": [304200, 231400], "2025-26": [304200, 161200]}}
+{"id": "T0328", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 29900, "limited": true}, "expected": {"2024-25": [357270, 231400], "2025-26": [357270, 161200]}}
+{"id": "T0329", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 29999, "limited": true}, "expected": {"2024-25": [357240, 231400], "2025-26": [357240, 161200]}}
+{"id": "T0330", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 30000, "limited": true}, "expected": {"2024-25": [357240, 231400], "2025-26": [357240, 161200]}}
+{"id": "T0331", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 30001, "limited": true}, "expected": {"2024-25": [357240, 231400], "2025-26": [357240, 161200]}}
+{"id": "T0332", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "interest": 30100, "limited": true}, "expected": {"2024-25": [357240, 231400], "2025-26": [357240, 161200]}}
+{"id": "T0333", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 24900, "family_senior": false}, "expected": {"2024-25": [358830, 231400], "2025-26": [358830, 161200]}}
+{"id": "T0334", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 24999, "family_senior": false}, "expected": {"2024-25": [358800, 231400], "2025-26": [358800, 161200]}}
+{"id": "T0335", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 25000, "family_senior": false}, "expected": {"2024-25": [358800, 231400], "2025-26": [358800, 161200]}}
+{"id": "T0336", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 25001, "family_senior": false}, "expected": {"2024-25": [358800, 231400], "2025-26": [358800, 161200]}}
+{"id": "T0337", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 25100, "family_senior": false}, "expected": {"2024-25": [358800, 231400], "2025-26": [358800, 161200]}}
+{"id": "T0338", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 49900, "family_senior": true}, "expected": {"2024-25": [351030, 231400], "2025-26": [351030, 161200]}}
+{"id": "T0339", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 49999, "family_senior": true}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0340", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 50000, "family_senior": true}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0341", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 50001, "family_senior": true}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0342", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "health": 50100, "family_senior": true}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0343", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 24900, "parent_senior": false}, "expected": {"2024-25": [358830, 231400], "2025-26": [358830, 161200]}}
+{"id": "T0344", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 24999, "parent_senior": false}, "expected": {"2024-25": [358800, 231400], "2025-26": [358800, 161200]}}
+{"id": "T0345", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 25000, "parent_senior": false}, "expected": {"2024-25": [358800, 231400], "2025-26": [358800, 161200]}}
+{"id": "T0346", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 25001, "parent_senior": false}, "expected": {"2024-25": [358800, 231400], "2025-26": [358800, 161200]}}
+{"id": "T0347", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 25100, "parent_senior": false}, "expected": {"2024-25": [358800, 231400], "2025-26": [358800, 161200]}}
+{"id": "T0348", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 49900, "parent_senior": true}, "expected": {"2024-25": [351030, 231400], "2025-26": [351030, 161200]}}
+{"id": "T0349", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 49999, "parent_senior": true}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0350", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 50000, "parent_senior": true}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0351", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 50001, "parent_senior": true}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0352", "group": "cap", "profile": {"salary": 1850000, "age": 34, "resident": true, "parents": 50100, "parent_senior": true}, "expected": {"2024-25": [351000, 231400], "2025-26": [351000, 161200]}}
+{"id": "T0353", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 59900, "metro": true}, "expected": {"2024-25": [351000, 215800], "2025-26": [351000, 150800]}}
+{"id": "T0354", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 60000, "metro": true}, "expected": {"2024-25": [351000, 215800], "2025-26": [351000, 150800]}}
+{"id": "T0355", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 60100, "metro": true}, "expected": {"2024-25": [350970, 215800], "2025-26": [350970, 150800]}}
+{"id": "T0356", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 239900, "metro": true}, "expected": {"2024-25": [294870, 215800], "2025-26": [294870, 150800]}}
+{"id": "T0357", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 240000, "metro": true}, "expected": {"2024-25": [294840, 215800], "2025-26": [294840, 150800]}}
+{"id": "T0358", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 240100, "metro": true}, "expected": {"2024-25": [294810, 215800], "2025-26": [294810, 150800]}}
+{"id": "T0359", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 299900, "metro": true}, "expected": {"2024-25": [276150, 215800], "2025-26": [276150, 150800]}}
+{"id": "T0360", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 300000, "metro": true}, "expected": {"2024-25": [276120, 215800], "2025-26": [276120, 150800]}}
+{"id": "T0361", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 300100, "metro": true}, "expected": {"2024-25": [276090, 215800], "2025-26": [276090, 150800]}}
+{"id": "T0362", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 359900, "metro": true}, "expected": {"2024-25": [263640, 215800], "2025-26": [263640, 150800]}}
+{"id": "T0363", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 360000, "metro": true}, "expected": {"2024-25": [263640, 215800], "2025-26": [263640, 150800]}}
+{"id": "T0364", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 360100, "metro": true}, "expected": {"2024-25": [263640, 215800], "2025-26": [263640, 150800]}}
+{"id": "T0365", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 59900, "metro": false}, "expected": {"2024-25": [351000, 215800], "2025-26": [351000, 150800]}}
+{"id": "T0366", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 60000, "metro": false}, "expected": {"2024-25": [351000, 215800], "2025-26": [351000, 150800]}}
+{"id": "T0367", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 60100, "metro": false}, "expected": {"2024-25": [350970, 215800], "2025-26": [350970, 150800]}}
+{"id": "T0368", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 239900, "metro": false}, "expected": {"2024-25": [294870, 215800], "2025-26": [294870, 150800]}}
+{"id": "T0369", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 240000, "metro": false}, "expected": {"2024-25": [294840, 215800], "2025-26": [294840, 150800]}}
+{"id": "T0370", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 240100, "metro": false}, "expected": {"2024-25": [294810, 215800], "2025-26": [294810, 150800]}}
+{"id": "T0371", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 299900, "metro": false}, "expected": {"2024-25": [276150, 215800], "2025-26": [276150, 150800]}}
+{"id": "T0372", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 300000, "metro": false}, "expected": {"2024-25": [276120, 215800], "2025-26": [276120, 150800]}}
+{"id": "T0373", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 300100, "metro": false}, "expected": {"2024-25": [276120, 215800], "2025-26": [276120, 150800]}}
+{"id": "T0374", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 359900, "metro": false}, "expected": {"2024-25": [276120, 215800], "2025-26": [276120, 150800]}}
+{"id": "T0375", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 360000, "metro": false}, "expected": {"2024-25": [276120, 215800], "2025-26": [276120, 150800]}}
+{"id": "T0376", "group": "hra", "profile": {"salary": 1800000, "age": 34, "resident": true, "basic": 600000, "hra": 280000, "rent": 360100, "metro": false}, "expected": {"2024-25": [276120, 215800], "2025-26": [276120, 150800]}}
+{"id": "T0377", "group": "combined", "profile": {"salary": 1400000, "age": 34, "resident": true, "basic": 540000, "hra": 270000, "rent": 300000, "metro": true, "c": 150000, "nps": 50000, "parents": 60000, "parent_senior": true, "health": 22000, "family_senior": false, "interest": 210000, "limited": false}, "expected": {"2024-25": [40460, 109200], "2025-26": [40460, 81900]}}
+{"id": "T0378", "group": "relief exit", "profile": {"salary": 5245890, "age": 34, "resident": true}, "expected": {"2024-25": [1568730, 1415330], "2025-26": [1568730, 1294170]}}
+{"id": "T0379", "group": "relief exit", "profile": {"salary": 5245900, "age": 34, "resident": true}, "expected": {"2024-25": [1568730, 1415340], "2025-26": [1568730, 1294170]}}
+{"id": "T0380", "group": "relief exit", "profile": {"salary": 5245910, "age": 34, "resident": true}, "expected": {"2024-25": [1568740, 1415350], "2025-26": [1568740, 1294180]}}
+{"id": "T0381", "group": "relief exit", "profile": {"salary": 10264680, "age": 34, "resident": true}, "expected": {"2024-25": [3440770, 3274630], "2025-26": [3440770, 3148790]}}
+{"id": "T0382", "group": "relief exit", "profile": {"salary": 10264690, "age": 34, "resident": true}, "expected": {"2024-25": [3440780, 3274640], "2025-26": [3440780, 3148800]}}
+{"id": "T0383", "group": "relief exit", "profile": {"salary": 10264700, "age": 34, "resident": true}, "expected": {"2024-25": [3440780, 3274650], "2025-26": [3440780, 3148810]}}
+{"id": "T0384", "group": "relief exit", "profile": {"salary": 20979990, "age": 34, "resident": true}, "expected": {"2024-25": [7918940, 7746430], "2025-26": [7918940, 7606950]}}
+{"id": "T0385", "group": "relief exit", "profile": {"salary": 20980000, "age": 34, "resident": true}, "expected": {"2024-25": [7918950, 7746440], "2025-26": [7918950, 7606950]}}
+{"id": "T0386", "group": "relief exit", "profile": {"salary": 20980010, "age": 34, "resident": true}, "expected": {"2024-25": [7918950, 7746450], "2025-26": [7918950, 7606950]}}
+{"id": "T0387", "group": "relief exit", "profile": {"salary": 53067820, "age": 34, "resident": true}, "expected": {"2024-25": [22394780, 20264200], "2025-26": [22394780, 20121200]}}
+{"id": "T0388", "group": "relief exit", "profile": {"salary": 53067830, "age": 34, "resident": true}, "expected": {"2024-25": [22394790, 20264200], "2025-26": [22394790, 20121200]}}
+{"id": "T0389", "group": "relief exit", "profile": {"salary": 53067840, "age": 34, "resident": true}, "expected": {"2024-25": [22394800, 20264210], "2025-26": [22394800, 20121210]}}
+{"id": "T0390", "group": "relief exit", "profile": {"salary": 5252600, "age": 34, "resident": true}, "expected": {"2024-25": [1571030, 1422300], "2025-26": [1571030, 1296470]}}
+{"id": "T0391", "group": "relief exit", "profile": {"salary": 5252610, "age": 34, "resident": true}, "expected": {"2024-25": [1571040, 1422310], "2025-26": [1571040, 1296480]}}
+{"id": "T0392", "group": "relief exit", "profile": {"salary": 5252620, "age": 34, "resident": true}, "expected": {"2024-25": [1571040, 1422320], "2025-26": [1571040, 1296480]}}
+{"id": "T0393", "group": "relief exit", "profile": {"salary": 10280330, "age": 34, "resident": true}, "expected": {"2024-25": [3446390, 3290900], "2025-26": [3446390, 3159350]}}
+{"id": "T0394", "group": "relief exit", "profile": {"salary": 10280340, "age": 34, "resident": true}, "expected": {"2024-25": [3446400, 3290910], "2025-26": [3446400, 3159360]}}
+{"id": "T0395", "group": "relief exit", "profile": {"salary": 10280350, "age": 34, "resident": true}, "expected": {"2024-25": [3446400, 3290920], "2025-26": [3446400, 3159360]}}
+{"id": "T0396", "group": "relief exit", "profile": {"salary": 20985390, "age": 34, "resident": true}, "expected": {"2024-25": [7921050, 7752050], "2025-26": [7921050, 7609050]}}
+{"id": "T0397", "group": "relief exit", "profile": {"salary": 20985400, "age": 34, "resident": true}, "expected": {"2024-25": [7921060, 7752060], "2025-26": [7921060, 7609060]}}
+{"id": "T0398", "group": "relief exit", "profile": {"salary": 20985410, "age": 34, "resident": true}, "expected": {"2024-25": [7921060, 7752060], "2025-26": [7921060, 7609060]}}
+{"id": "T0399", "group": "relief exit", "profile": {"salary": 5245890, "age": 34, "resident": true}, "expected": {"2024-25": [1568730, 1415330], "2025-26": [1568730, 1294170]}}
+{"id": "T0400", "group": "relief exit", "profile": {"salary": 5245900, "age": 34, "resident": true}, "expected": {"2024-25": [1568730, 1415340], "2025-26": [1568730, 1294170]}}
+{"id": "T0401", "group": "relief exit", "profile": {"salary": 5245910, "age": 34, "resident": true}, "expected": {"2024-25": [1568740, 1415350], "2025-26": [1568740, 1294180]}}
+{"id": "T0402", "group": "relief exit", "profile": {"salary": 10264680, "age": 34, "resident": true}, "expected": {"2024-25": [3440770, 3274630], "2025-26": [3440770, 3148790]}}
+{"id": "T0403", "group": "relief exit", "profile": {"salary": 10264690, "age": 34, "resident": true}, "expected": {"2024-25": [3440780, 3274640], "2025-26": [3440780, 3148800]}}
+{"id": "T0404", "group": "relief exit", "profile": {"salary": 10264700, "age": 34, "resident": true}, "expected": {"2024-25": [3440780, 3274650], "2025-26": [3440780, 3148810]}}
+{"id": "T0405", "group": "relief exit", "profile": {"salary": 20979990, "age": 34, "resident": true}, "expected": {"2024-25": [7918940, 7746430], "2025-26": [7918940, 7606950]}}
+{"id": "T0406", "group": "relief exit", "profile": {"salary": 20980000, "age": 34, "resident": true}, "expected": {"2024-25": [7918950, 7746440], "2025-26": [7918950, 7606950]}}
+{"id": "T0407", "group": "relief exit", "profile": {"salary": 20980010, "age": 34, "resident": true}, "expected": {"2024-25": [7918950, 7746450], "2025-26": [7918950, 7606950]}}
+{"id": "T0408", "group": "relief exit", "profile": {"salary": 53067820, "age": 34, "resident": true}, "expected": {"2024-25": [22394780, 20264200], "2025-26": [22394780, 20121200]}}
+{"id": "T0409", "group": "relief exit", "profile": {"salary": 53067830, "age": 34, "resident": true}, "expected": {"2024-25": [22394790, 20264200], "2025-26": [22394790, 20121200]}}
+{"id": "T0410", "group": "relief exit", "profile": {"salary": 53067840, "age": 34, "resident": true}, "expected": {"2024-25": [22394800, 20264210], "2025-26": [22394800, 20121210]}}
+{"id": "T0411", "group": "relief exit", "profile": {"salary": 5236180, "age": 34, "resident": true}, "expected": {"2024-25": [1558630, 1405230], "2025-26": [1558630, 1290830]}}
+{"id": "T0412", "group": "relief exit", "profile": {"salary": 5236190, "age": 34, "resident": true}, "expected": {"2024-25": [1558640, 1405240], "2025-26": [1558640, 1290840]}}
+{"id": "T0413", "group": "relief exit", "profile": {"salary": 5236200, "age": 34, "resident": true}, "expected": {"2024-25": [1558650, 1405250], "2025-26": [1558650, 1290840]}}
+{"id": "T0414", "group": "relief exit", "profile": {"salary": 10271940, "age": 34, "resident": true}, "expected": {"2024-25": [3443380, 3282180], "2025-26": [3443380, 3156340]}}
+{"id": "T0415", "group": "relief exit", "profile": {"salary": 10271950, "age": 34, "resident": true}, "expected": {"2024-25": [3443390, 3282190], "2025-26": [3443390, 3156350]}}
+{"id": "T0416", "group": "relief exit", "profile": {"salary": 10271960, "age": 34, "resident": true}, "expected": {"2024-25": [3443390, 3282200], "2025-26": [3443390, 3156350]}}
+{"id": "T0417", "group": "relief exit", "profile": {"salary": 20967790, "age": 34, "resident": true}, "expected": {"2024-25": [7906250, 7733740], "2025-26": [7906250, 7602180]}}
+{"id": "T0418", "group": "relief exit", "profile": {"salary": 20967800, "age": 34, "resident": true}, "expected": {"2024-25": [7906260, 7733750], "2025-26": [7906260, 7602190]}}
+{"id": "T0419", "group": "relief exit", "profile": {"salary": 20967810, "age": 34, "resident": true}, "expected": {"2024-25": [7906270, 7733760], "2025-26": [7906270, 7602200]}}
+{"id": "T0420", "group": "HRA actual cap", "profile": {"salary": 1600000, "age": 34, "resident": true, "basic": 600000, "hra": 239990, "rent": 300000, "metro": true}, "expected": {"2024-25": [213720, 153400], "2025-26": [213720, 113100]}}
+{"id": "T0421", "group": "HRA metro cap", "profile": {"salary": 1600000, "age": 34, "resident": true, "basic": 600000, "hra": 320000, "rent": 359990, "metro": true}, "expected": {"2024-25": [195000, 153400], "2025-26": [195000, 113100]}}
+{"id": "T0422", "group": "salary floor", "profile": {"salary": 49990, "age": 34, "resident": true, "c": 150000}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0423", "group": "HRA actual cap", "profile": {"salary": 1600000, "age": 34, "resident": true, "basic": 600000, "hra": 240000, "rent": 300000, "metro": true}, "expected": {"2024-25": [213720, 153400], "2025-26": [213720, 113100]}}
+{"id": "T0424", "group": "HRA metro cap", "profile": {"salary": 1600000, "age": 34, "resident": true, "basic": 600000, "hra": 320000, "rent": 360000, "metro": true}, "expected": {"2024-25": [195000, 153400], "2025-26": [195000, 113100]}}
+{"id": "T0425", "group": "salary floor", "profile": {"salary": 50000, "age": 34, "resident": true, "c": 150000}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0426", "group": "HRA actual cap", "profile": {"salary": 1600000, "age": 34, "resident": true, "basic": 600000, "hra": 240010, "rent": 300000, "metro": true}, "expected": {"2024-25": [213720, 153400], "2025-26": [213720, 113100]}}
+{"id": "T0427", "group": "HRA metro cap", "profile": {"salary": 1600000, "age": 34, "resident": true, "basic": 600000, "hra": 320000, "rent": 360010, "metro": true}, "expected": {"2024-25": [195000, 153400], "2025-26": [195000, 113100]}}
+{"id": "T0428", "group": "salary floor", "profile": {"salary": 50010, "age": 34, "resident": true, "c": 150000}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}
+{"id": "T0429", "group": "zero", "profile": {"salary": 0, "age": 34, "resident": true}, "expected": {"2024-25": [0, 0], "2025-26": [0, 0]}}

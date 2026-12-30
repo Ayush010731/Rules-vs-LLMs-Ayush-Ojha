@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+*.bak
+.vscode/
+
+.env*
+__pycache__/
+*.pyc
+*.bak
+.venv/
